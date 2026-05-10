@@ -1,149 +1,236 @@
-
-<!-- Bootstrap -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
 <title>admin.chinesetest.cn/queryScore.do</title>
-<link rel="stylesheet" href="styles.css" type="text/css">
-<div class="well-sm">
-	<center>
-	  <h2>中文考试成绩在线验证结果查询</h3>
-	  <h4>汉考国际教育科技（北京）有限公司（CTI）</h4>
-	</center>
-	<div class="panel panel-default">
-		<div class="well-lg" >
-			<div class="panel panel-default">
-				<!-- Default panel contents -->
-				<div class="panel-body">
-					Information of test taker 
-				</div>
-				<!-- Table -->
-				<table class="table table-bordered">
-					<tbody>
-						<tr>
-							<td class="active text-right">Name on Certificate </td>
-							<td>KLARASANI NURRAHMI SAFITRI</td>
-							<td rowspan="5" width="100px">
-								<img src="test.jpeg" height="200px"/>
-							</td>
-						</tr>
-						<tr>
-							<td class="active text-right">Chinese Name</td>
-							<td>佘凡奇</td>
-						</tr>
-						<tr>
-							<td class="active text-right">Nationality</td>
-							<td>印度尼西亚</td>
-						</tr>
-						<tr>
-							<td class="active text-right">Gender</td>
-							<td>女</td>
-						</tr>
-						<tr>
-							<td colspan="2" class="" style="font-size:14px;">考试信息</td>
-						</tr>
-						<tr>
-							<td class="active text-right">考点名称</td>
-							<td colspan="2">印度尼西亚阿拉扎大学孔子学院(网考)</td>
-						</tr>
-						<tr>
-							<td class="active text-right">Ticket No.</td>
-							<td colspan="2">H52451713110056481&nbsp;&nbsp;H92451713192048882</td>
-						</tr>
-						<tr>
-							<td class="active text-right">证书编号</td>
-							<td colspan="2"> H52426023314</td>
-						</tr>
-						<tr>
-							<td class="active text-right">Test Type</td>
-							<td colspan="2">HSK五级</td>
-						</tr>
-						
-						<tr>
-							<td class="active text-right">Test Time</td>
-							<td colspan="2">Apr 11, 2026</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-			
-			
-			<div class="panel panel-default">
-				<!-- Default panel contents -->
-				<div class="panel-body">
-					HSK五级(Apr 11, 2026)中文水平考试
-				</div>
-				<!-- Table -->
-				<table class="table table-bordered">
-					<thead>
-						<tr class="active">					
-								<th><div align="center">听力</div></th>
-								<th><div align="center">阅读</div></th>				
-								<th><div align="center">写作</div></th>
-							<th>
-							<div align="center">
-									Total Score
-							</div>
-							</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td align="center">
-								65
-							</td>
-							
-							<td align="center">
-								68
-							</td>
-							
-							<td align="center">
-								81
-							</td>
-							
-							<td align="center">
-								214
-							</td>
-							</td>
-						</tr>
-					</tbody>
-				</table>
-				
-			</div>
-			
-			<!-- 越南才显示 或者 能关联上口语的才显示 flag 代表关联上成绩 180 越南-->
-			
-			
-				<div class="panel panel-default">
-					<!-- Default panel contents -->
-					<div class="panel-body">
-						HSKK（高级）(Apr 11, 2026)中文水平考试
-					</div>
-					<!-- Table -->
-					<table class="table table-bordered">
-						<thead>
-							<tr class="active">
-								<th><div align="center">口试</div></th>
-								
-								<th><div align="center">Total Score</div></th>
+<style>
+/* Bootstrap v3.3.0 full CSS inlined — zero external dependency */
+html{font-family:sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}body{margin:0}article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section,summary{display:block}audio,canvas,progress,video{display:inline-block;vertical-align:baseline}audio:not([controls]){display:none;height:0}[hidden],template{display:none}a{background-color:transparent}a:active,a:hover{outline:0}abbr[title]{border-bottom:1px dotted}b,strong{font-weight:700}dfn{font-style:italic}h1{margin:.67em 0;font-size:2em}mark{color:#000;background:#ff0}small{font-size:80%}sub,sup{position:relative;font-size:75%;line-height:0;vertical-align:baseline}sup{top:-.5em}sub{bottom:-.25em}img{border:0}svg:not(:root){overflow:hidden}figure{margin:1em 40px}hr{height:0;-webkit-box-sizing:content-box;-moz-box-sizing:content-box;box-sizing:content-box}pre{overflow:auto}code,kbd,pre,samp{font-family:monospace,monospace;font-size:1em}button,input,optgroup,select,textarea{margin:0;font:inherit;color:inherit}button{overflow:visible}button,select{text-transform:none}button,html input[type=button],input[type=reset],input[type=submit]{-webkit-appearance:button;cursor:pointer}button[disabled],html input[disabled]{cursor:default}button::-moz-focus-inner,input::-moz-focus-inner{padding:0;border:0}input{line-height:normal}input[type=checkbox],input[type=radio]{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;padding:0}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{height:auto}input[type=search]{-webkit-box-sizing:content-box;-moz-box-sizing:content-box;box-sizing:content-box;-webkit-appearance:textfield}input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none}fieldset{padding:.35em .625em .75em;margin:0 2px;border:1px solid silver}legend{padding:0;border:0}textarea{overflow:auto}optgroup{font-weight:700}table{border-spacing:0;border-collapse:collapse}td,th{padding:0}*,:before,:after{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}html{font-size:10px;-webkit-tap-highlight-color:rgba(0,0,0,0)}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background-color:#fff}input,button,select,textarea{font-family:inherit;font-size:inherit;line-height:inherit}a{color:#428bca;text-decoration:none}a:hover,a:focus{color:#2a6496;text-decoration:underline}a:focus{outline:thin dotted;outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}figure{margin:0}img{vertical-align:middle}.img-responsive{display:block;max-width:100%;height:auto}.img-rounded{border-radius:6px}.img-circle{border-radius:50%}hr{margin-top:20px;margin-bottom:20px;border:0;border-top:1px solid #eee}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}h1,h2,h3,h4,h5,h6,.h1,.h2,.h3,.h4,.h5,.h6{font-family:inherit;font-weight:500;line-height:1.1;color:inherit}h1 small,h2 small,h3 small,h4 small,h5 small,h6 small,.h1 small,.h2 small,.h3 small,.h4 small,.h5 small,.h6 small{font-weight:400;line-height:1;color:#777}h1,.h1,h2,.h2,h3,.h3{margin-top:20px;margin-bottom:10px}h4,.h4,h5,.h5,h6,.h6{margin-top:10px;margin-bottom:10px}h1,.h1{font-size:36px}h2,.h2{font-size:30px}h3,.h3{font-size:24px}h4,.h4{font-size:18px}h5,.h5{font-size:14px}h6,.h6{font-size:12px}p{margin:0 0 10px}small,.small{font-size:85%}.text-left{text-align:left}.text-right{text-align:right}.text-center{text-align:center}.text-muted{color:#777}.text-primary{color:#428bca}.text-success{color:#3c763d}.text-info{color:#31708f}.text-warning{color:#8a6d3b}.text-danger{color:#a94442}.bg-primary{color:#fff;background-color:#428bca}.bg-success{background-color:#dff0d8}.bg-info{background-color:#d9edf7}.bg-warning{background-color:#fcf8e3}.bg-danger{background-color:#f2dede}.container{padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media(min-width:768px){.container{width:750px}}@media(min-width:992px){.container{width:970px}}@media(min-width:1200px){.container{width:1170px}}.container-fluid{padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}.row{margin-right:-15px;margin-left:-15px}table{background-color:transparent}caption{padding-top:8px;padding-bottom:8px;color:#777;text-align:left}th{text-align:left}.table{width:100%;max-width:100%;margin-bottom:20px}.table>thead>tr>th,.table>tbody>tr>th,.table>tfoot>tr>th,.table>thead>tr>td,.table>tbody>tr>td,.table>tfoot>tr>td{padding:8px;line-height:1.42857143;vertical-align:top;border-top:1px solid #ddd}.table>thead>tr>th{vertical-align:bottom;border-bottom:2px solid #ddd}.table>caption+thead>tr:first-child>th,.table>colgroup+thead>tr:first-child>th,.table>thead:first-child>tr:first-child>th,.table>caption+thead>tr:first-child>td,.table>colgroup+thead>tr:first-child>td,.table>thead:first-child>tr:first-child>td{border-top:0}.table>tbody+tbody{border-top:2px solid #ddd}.table .table{background-color:#fff}.table-bordered{border:1px solid #ddd}.table-bordered>thead>tr>th,.table-bordered>tbody>tr>th,.table-bordered>tfoot>tr>th,.table-bordered>thead>tr>td,.table-bordered>tbody>tr>td,.table-bordered>tfoot>tr>td{border:1px solid #ddd}.table-bordered>thead>tr>th,.table-bordered>thead>tr>td{border-bottom-width:2px}.table-striped>tbody>tr:nth-child(odd){background-color:#f9f9f9}.table-hover>tbody>tr:hover{background-color:#f5f5f5}.table>thead>tr>td.active,.table>tbody>tr>td.active,.table>tfoot>tr>td.active,.table>thead>tr>th.active,.table>tbody>tr>th.active,.table>tfoot>tr>th.active,.table>thead>tr.active>td,.table>tbody>tr.active>td,.table>tfoot>tr.active>td,.table>thead>tr.active>th,.table>tbody>tr.active>th,.table>tfoot>tr.active>th{background-color:#f5f5f5}.panel{margin-bottom:20px;background-color:#fff;border:1px solid transparent;border-radius:4px;-webkit-box-shadow:0 1px 1px rgba(0,0,0,.05);box-shadow:0 1px 1px rgba(0,0,0,.05)}.panel-body{padding:15px}.panel-heading{padding:10px 15px;border-bottom:1px solid transparent;border-top-left-radius:3px;border-top-right-radius:3px}.panel-title{margin-top:0;margin-bottom:0;font-size:16px;color:inherit}.panel-footer{padding:10px 15px;background-color:#f5f5f5;border-top:1px solid #ddd;border-bottom-right-radius:3px;border-bottom-left-radius:3px}.panel>.list-group{margin-bottom:0}.panel-default{border-color:#ddd}.panel-default>.panel-heading{color:#333;background-color:#f5f5f5;border-color:#ddd}.well{min-height:20px;padding:19px;margin-bottom:20px;background-color:#f5f5f5;border:1px solid #e3e3e3;border-radius:4px;-webkit-box-shadow:inset 0 1px 1px rgba(0,0,0,.05);box-shadow:inset 0 1px 1px rgba(0,0,0,.05)}.well-lg{padding:24px;border-radius:6px}.well-sm{padding:9px;border-radius:3px}.alert{padding:15px;margin-bottom:20px;border:1px solid transparent;border-radius:4px}.alert h4{margin-top:0;color:inherit}.alert .alert-link{font-weight:700}.alert>p,.alert>ul{margin-bottom:0}.alert-warning{color:#8a6d3b;background-color:#fcf8e3;border-color:#faebcc}.clearfix:before,.clearfix:after,.panel-body:before,.panel-body:after,.row:before,.row:after{display:table;content:" "}.clearfix:after,.panel-body:after,.row:after{clear:both}.pull-right{float:right!important}.pull-left{float:left!important}.hidden{display:none!important;visibility:hidden!important}
+</style>
+</head>
+<body>
 
-								<th><div align="center">Status</div></th>
-							</tr>
-						</thead>
-						<tbody>
-							<tr>
-								<td align="center">
-									62
-								</td>
-								
-								<td align="center">62</td>
-								<td align="center">合格</td>		
-							</tr>
-						</tbody>
-					</table>
-				</div>
-			<center>
-	 			<h6>最终解释权归汉考国际所有</h6>
-			</center>
-			
-		</div>
-	</div>
-	
+<div class="well-sm">
+  <center>
+    <h2>中文考试成绩在线验证结果查询</h2>
+    <h4>汉考国际教育科技（北京）有限公司（CTI）</h4>
+  </center>
+
+  <div class="panel panel-default">
+    <div class="well-lg">
+
+      <!-- Info panel — hidden until data is ready -->
+      <div class="panel panel-default" id="panel-info" style="display:none">
+        <!-- Default panel contents -->
+        <div class="panel-body">Information of test taker</div>
+        <!-- Table -->
+        <table class="table table-bordered">
+          <tbody>
+            <tr>
+              <td class="active text-right">Name on Certificate</td>
+              <td id="f-name"></td>
+              <td rowspan="5" width="100px" id="f-photo-cell">
+                <img id="f-photo" src="" height="200px"/>
+              </td>
+            </tr>
+            <tr>
+              <td class="active text-right">Chinese Name</td>
+              <td id="f-cname"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">Nationality</td>
+              <td id="f-nation"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">Gender</td>
+              <td id="f-gender"></td>
+            </tr>
+            <tr>
+              <td colspan="2" class="" style="font-size:14px;">考试信息</td>
+            </tr>
+            <tr>
+              <td class="active text-right">考点名称</td>
+              <td colspan="2" id="f-center"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">Ticket No.</td>
+              <td colspan="2" id="f-ticket"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">证书编号</td>
+              <td colspan="2" id="f-cert"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">Test Type</td>
+              <td colspan="2" id="f-type"></td>
+            </tr>
+            <tr>
+              <td class="active text-right">Test Time</td>
+              <td colspan="2" id="f-time"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- HSK scores panel -->
+      <div class="panel panel-default" id="panel-hsk" style="display:none">
+        <!-- Default panel contents -->
+        <div class="panel-body" id="hsk-title"></div>
+        <!-- Table -->
+        <table class="table table-bordered">
+          <thead>
+            <tr class="active">
+              <th><div align="center">听力</div></th>
+              <th><div align="center">阅读</div></th>
+              <th><div align="center">写作</div></th>
+              <th><div align="center">Total Score</div></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" id="f-listen"></td>
+              <td align="center" id="f-read"></td>
+              <td align="center" id="f-write"></td>
+              <td align="center" id="f-htotal"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- HSKK speaking panel -->
+      <div class="panel panel-default" id="panel-hskk" style="display:none">
+        <!-- Default panel contents -->
+        <div class="panel-body" id="hskk-title"></div>
+        <!-- Table -->
+        <table class="table table-bordered">
+          <thead>
+            <tr class="active">
+              <th><div align="center">口试</div></th>
+              <th><div align="center">Total Score</div></th>
+              <th><div align="center">Status</div></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" id="f-speak"></td>
+              <td align="center" id="f-ktotal"></td>
+              <td align="center" id="f-kstatus"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Error / loading messages -->
+      <div id="msg-area"></div>
+
+      <center>
+        <h6>最终解释权归汉考国际所有</h6>
+      </center>
+
+    </div>
+  </div>
 </div>
+
+<script>
+(async function () {
+
+  /* helper: safely set textContent */
+  function set(id, val) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = (val != null) ? String(val) : '';
+  }
+
+  /* helper: escape HTML for innerHTML usage */
+  function esc(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  /* show a warning banner */
+  function warn(html) {
+    document.getElementById('msg-area').innerHTML =
+      '<div class="alert alert-warning"><strong>Notice:</strong> ' + html + '</div>';
+  }
+
+  /* ── 1. read ?zsid from the URL ── */
+  var zsid = new URLSearchParams(window.location.search).get('zsid');
+  if (!zsid) {
+    warn('No student ID provided. Append <code>?zsid=XXXXXXXX</code> to the URL.');
+    return;
+  }
+
+  /* ── 2. fetch students.json (must live beside this file on a server) ── */
+  var students;
+  try {
+    var res = await fetch('students.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    students = await res.json();
+  } catch (e) {
+    warn('Could not load <code>students.json</code>. Ensure it is in the same directory and served over HTTP/S. (' + esc(e.message) + ')');
+    return;
+  }
+
+  /* ── 3. find the matching record ── */
+  var s = students.find(function (r) { return String(r.zsid) === String(zsid); });
+  if (!s) {
+    warn('No record found for zsid = <strong>' + esc(zsid) + '</strong>.');
+    return;
+  }
+
+  /* ── 4. populate "Information of test taker" panel ── */
+  set('f-name',   s['Name on Certificate']);
+  set('f-cname',  s['Chinese Name']);
+  set('f-nation', s['Nationality']);
+  set('f-gender', s['Gender']);
+  set('f-center', s['Exam Center']);
+  set('f-cert',   s['Certificate No.']);
+  set('f-type',   s['Test Type']);
+  set('f-time',   s['Test Time']);
+
+  /* Ticket No. — original had &nbsp; after the value */
+  var ticketEl = document.getElementById('f-ticket');
+  if (ticketEl) {
+    ticketEl.textContent = s['Ticket No.'] || '';
+    ticketEl.appendChild(document.createTextNode('\u00a0'));   /* &nbsp; */
+  }
+
+  /* Photo */
+  if (s['Photo']) {
+    document.getElementById('f-photo').src = s['Photo'];
+  } else {
+    var cell = document.getElementById('f-photo-cell');
+    cell.innerHTML = '';   /* remove img, leave blank cell */
+  }
+
+  document.getElementById('panel-info').style.display = '';
+
+  /* ── 5. HSK scores ── */
+  var hasHSK = s['HSK Total'] !== undefined && s['HSK Total'] !== '';
+  if (hasHSK) {
+    document.getElementById('hsk-title').textContent =
+      (s['Test Type'] || '') + '(' + (s['Test Time'] || '') + ')中文水平考试';
+    set('f-listen', s['HSK Listening']);
+    set('f-read',   s['HSK Reading']);
+    set('f-write',  s['HSK Writing']);
+    set('f-htotal', s['HSK Total']);
+    document.getElementById('panel-hsk').style.display = '';
+  }
+
+  /* ── 6. HSKK speaking ── */
+  var hasHSKK = s['HSKK Total'] !== undefined && s['HSKK Total'] !== '';
+  if (hasHSKK) {
+    var lvl = s['HSKK Level'] || '高级';
+    document.getElementById('hskk-title').textContent =
+      'HSKK（' + lvl + '）(' + (s['Test Time'] || '') + ')中文水平考试';
+    set('f-speak',   s['HSKK Speaking']);
+    set('f-ktotal',  s['HSKK Total']);
+    set('f-kstatus', s['HSKK Status']);
+    document.getElementById('panel-hskk').style.display = '';
+  }
+
+})();
+</script>
+
+</body>
+</html>
